@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/DeepX-Jarvis-Thumbnail.png" alt="DeepX Jarvis v4.6.3" width="420" />
+<img src="docs/DeepX-Jarvis-Thumbnail.png" alt="NEXORA-AI v4.6.3" width="420" />
 
 # NEXORA-AI(`v4.6.3`)
 

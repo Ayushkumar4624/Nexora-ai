@@ -2,7 +2,7 @@
 
 <img src="docs/DeepX-Jarvis-Thumbnail.png" alt="DeepX Jarvis v4.6.3" width="420" />
 
-# DeepX Jarvis (`v4.6.3`)
+# NEXORA-AI(`v4.6.3`)
 
 **Live 3D Voice & Screen AI Companion for Android**
 
